@@ -1,0 +1,4 @@
+torch>=2.1
+nltk>=3.8        # solo para BLEU (scripts/evaluate.py)
+matplotlib>=3.7  # solo para las gráficas
+pytest>=7.0      # solo para los tests

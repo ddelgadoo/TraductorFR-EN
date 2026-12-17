@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traductor-fr-en"
+version = "0.1.0"
+description = "Transformer encoder-decoder (PyTorch) que traduce de francés a inglés"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "nltk>=3.8", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
